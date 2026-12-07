@@ -1,0 +1,12 @@
+# Edge runtime + dashboard (all the Raspberry Pi / edge gateway needs)
+numpy>=1.24
+opencv-python>=4.8
+onnxruntime>=1.16
+pillow>=10.0
+matplotlib>=3.7
+streamlit>=1.30
+
+# Training and export (laptop / cloud only)
+torch>=2.1
+onnx>=1.15
+onnxscript>=0.1
