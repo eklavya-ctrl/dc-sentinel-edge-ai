@@ -1,0 +1,141 @@
+{
+ "machine": {
+  "cpu": "x86_64",
+  "cores": 2,
+  "python": "3.13.18",
+  "onnxruntime": "1.29.0"
+ },
+ "test_frames": 300,
+ "params": 127146,
+ "macs": 118251520,
+ "variants": [
+  {
+   "variant": "PyTorch FP32",
+   "size_kb": 578.4111328125,
+   "lat_1t_ms": 8.357970710001155,
+   "p95_1t_ms": 9.756032449945451,
+   "fps_1t": 119.646267580646,
+   "lat_2t_ms": 9.775034649994723,
+   "AP50_person": 0.9551393198430771,
+   "AP50_hotspot": 0.9261401019442828,
+   "mAP50": 0.9406397108936799,
+   "IoU_background": 0.9686377103294491,
+   "IoU_server": 0.9390633620117269,
+   "IoU_person": 0.8701079445970266,
+   "IoU_hotspot": 0.9065958002962446,
+   "mIoU": 0.9211012043086118,
+   "hotspot_precision": 0.9415204678362573,
+   "hotspot_recall": 0.9415204678362573
+  },
+  {
+   "variant": "ONNX Runtime FP32",
+   "size_kb": 505.642578125,
+   "lat_1t_ms": 3.090176850012085,
+   "p95_1t_ms": 3.9859286998535026,
+   "fps_1t": 323.6060745183853,
+   "lat_2t_ms": 1.808360469985928,
+   "AP50_person": 0.9551393198430771,
+   "AP50_hotspot": 0.9261401019442828,
+   "mAP50": 0.9406397108936799,
+   "IoU_background": 0.9686377103294491,
+   "IoU_server": 0.9390633620117269,
+   "IoU_person": 0.8701079445970266,
+   "IoU_hotspot": 0.9065958002962446,
+   "mIoU": 0.9211012043086118,
+   "hotspot_precision": 0.9415204678362573,
+   "hotspot_recall": 0.9415204678362573
+  },
+  {
+   "variant": "ONNX Runtime INT8",
+   "size_kb": 220.052734375,
+   "lat_1t_ms": 3.958025090009869,
+   "p95_1t_ms": 5.7193268999071725,
+   "fps_1t": 252.65125340514368,
+   "lat_2t_ms": 2.462504574994,
+   "AP50_person": 0.9552059407305806,
+   "AP50_hotspot": 0.9259088385590796,
+   "mAP50": 0.94055738964483,
+   "IoU_background": 0.9681081112982306,
+   "IoU_server": 0.9377886928964977,
+   "IoU_person": 0.8668114897631655,
+   "IoU_hotspot": 0.9073879551820728,
+   "mIoU": 0.9200240622849917,
+   "hotspot_precision": 0.9387755102040817,
+   "hotspot_recall": 0.9415204678362573
+  },
+  {
+   "variant": "Threshold baseline (no ML)",
+   "size_kb": 0,
+   "lat_1t_ms": NaN,
+   "p95_1t_ms": NaN,
+   "fps_1t": NaN,
+   "lat_2t_ms": NaN,
+   "AP50_person": 2.777777777777778e-05,
+   "AP50_hotspot": 0.8241030862275551,
+   "mAP50": 0.41206543200266643,
+   "IoU_background": 0.9106972290274998,
+   "IoU_server": 0.5871749271958752,
+   "IoU_person": 0.06357676857844231,
+   "IoU_hotspot": 0.8745480838756327,
+   "mIoU": 0.6089992521693625,
+   "hotspot_precision": 0.9318885448916409,
+   "hotspot_recall": 0.8801169590643275
+  }
+ ],
+ "pipeline_ms_int8_1t": 4.2539524300218545,
+ "gan": [
+  {
+   "condition": "normal",
+   "generated": {
+    "hotspot_rate": 0.08,
+    "person_rate": 0.01,
+    "condition_accuracy": 0.91
+   },
+   "simulator": {
+    "hotspot_rate": 0.0,
+    "person_rate": 0.0,
+    "condition_accuracy": 1.0
+   }
+  },
+  {
+   "condition": "hotspot",
+   "generated": {
+    "hotspot_rate": 0.85,
+    "person_rate": 0.1,
+    "condition_accuracy": 0.76
+   },
+   "simulator": {
+    "hotspot_rate": 0.99,
+    "person_rate": 0.0,
+    "condition_accuracy": 0.99
+   }
+  },
+  {
+   "condition": "person",
+   "generated": {
+    "hotspot_rate": 0.31,
+    "person_rate": 0.41,
+    "condition_accuracy": 0.31
+   },
+   "simulator": {
+    "hotspot_rate": 0.03,
+    "person_rate": 1.0,
+    "condition_accuracy": 0.97
+   }
+  },
+  {
+   "condition": "hotspot+person",
+   "generated": {
+    "hotspot_rate": 0.98,
+    "person_rate": 0.52,
+    "condition_accuracy": 0.52
+   },
+   "simulator": {
+    "hotspot_rate": 0.97,
+    "person_rate": 0.99,
+    "condition_accuracy": 0.96
+   }
+  }
+ ],
+ "gan_latency_ms": 1.2957418599762605
+}
