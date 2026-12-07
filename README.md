@@ -1,7 +1,6 @@
 # DC-Sentinel: Edge AI Thermal and Safety Monitoring for Data Centres
 
-**Course:** Edge AI and Robotics: Data Center Vision · **Lab Evaluation 2 (Project 2)**  
-**Author:** Eklavya Srivastava (102308099)
+**Course:** Edge AI and Robotics: Data Center Vision · **Lab Evaluation 2 (Project 2)**
 
 This Python application uses all three computer-vision concepts the brief asks for:
 
