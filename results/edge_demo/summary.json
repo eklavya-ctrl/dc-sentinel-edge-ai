@@ -1,0 +1,70 @@
+{
+ "frames": 150,
+ "model": "sentinel_int8.onnx",
+ "threads": 1,
+ "mean_ms": 4.263518613300524,
+ "p95_ms": 4.9455970500048325,
+ "fps": 234.54805542079447,
+ "events": [
+  {
+   "ts": 1796278892.622783,
+   "frame": "sim_048",
+   "event": "ALERT",
+   "level": "WARNING",
+   "type": "hotspot",
+   "u": 14,
+   "msg": "Hotspot at U14: 51.5 C"
+  },
+  {
+   "ts": 1796278892.7889051,
+   "frame": "sim_063",
+   "event": "ALERT",
+   "level": "SAFETY",
+   "type": "person",
+   "u": null,
+   "msg": "1 person(s) in restricted aisle"
+  },
+  {
+   "ts": 1796278893.0168822,
+   "frame": "sim_084",
+   "event": "ALERT",
+   "level": "CRITICAL",
+   "type": "hotspot",
+   "u": 14,
+   "msg": "Hotspot at U14: 71.3 C"
+  },
+  {
+   "ts": 1796278893.0169294,
+   "frame": "sim_084",
+   "event": "ALERT",
+   "level": "SAFETY",
+   "type": "proximity",
+   "u": 14,
+   "msg": "Person close to critical hotspot at U14"
+  },
+  {
+   "ts": 1796278893.0169415,
+   "frame": "sim_084",
+   "event": "CLEARED",
+   "type": "hotspot",
+   "u": 14,
+   "level": "WARNING"
+  },
+  {
+   "ts": 1796278893.36941,
+   "frame": "sim_116",
+   "event": "CLEARED",
+   "type": "proximity",
+   "u": 14,
+   "level": "SAFETY"
+  },
+  {
+   "ts": 1796278893.5455985,
+   "frame": "sim_132",
+   "event": "CLEARED",
+   "type": "person",
+   "u": null,
+   "level": "SAFETY"
+  }
+ ]
+}
